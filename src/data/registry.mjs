@@ -9,7 +9,7 @@
 export const GITHUB_USER = "swstegall";
 // The Bahamut Discord. Development moved there from the Garlemald Discord;
 // every Discord link on the site resolves through this constant.
-export const DISCORD_URL = "https://discord.gg/GUDC2pDNGD";
+export const DISCORD_URL = "https://discord.gg/eH7mw8JsAu";
 export const SITE_REPO = "garlemald-software-site";
 
 /**
